@@ -1,0 +1,52 @@
+body.dark {
+  background: #0f172a;
+  color: #e5e7eb;
+  margin: 0;
+  font-family: system-ui;
+}
+
+.app {
+  display: flex;
+  height: 100vh;
+}
+
+.sidebar {
+  width: 260px;
+  background: #020617;
+  padding: 12px;
+  overflow-y: auto;
+}
+
+.customer {
+  padding: 10px;
+  border-radius: 6px;
+  cursor: pointer;
+  margin-bottom: 6px;
+  background: #020617;
+}
+.customer:hover {
+  background: #1e293b;
+}
+
+.chat {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+}
+
+#messages {
+  flex: 1;
+  padding: 16px;
+  overflow-y: auto;
+}
+
+.msg {
+  margin-bottom: 10px;
+}
+.msg.ai { color: #22c55e; }
+.msg.user { color: #60a5fa; }
+
+.controls {
+  padding: 10px;
+  border-top: 1px solid #334155;
+}

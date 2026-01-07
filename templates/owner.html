@@ -1,0 +1,33 @@
+{% extends "base.html" %}
+{% block content %}
+<h2>📥 Inbox nội bộ (AI hỏi giá)</h2>
+
+<div id="owner-box"></div>
+
+<input id="price" placeholder="Nhập giá..." />
+<input id="user_id" placeholder="User ID khách" />
+<button onclick="sendPrice()">Gửi giá</button>
+
+<script>
+async function loadMessages() {
+  const res = await fetch("/api/owner/messages");
+  const data = await res.json();
+
+  document.getElementById("owner-box").innerHTML =
+    data.map(m => `<div>${m}</div>`).join("");
+}
+
+async function sendPrice() {
+  await fetch("/api/owner/reply", {
+    method: "POST",
+    headers: {"Content-Type": "application/json"},
+    body: JSON.stringify({
+      user_id: document.getElementById("user_id").value,
+      price: document.getElementById("price").value
+    })
+  });
+}
+
+setInterval(loadMessages, 2000);
+</script>
+{% endblock %}

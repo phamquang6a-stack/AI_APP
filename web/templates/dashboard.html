@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>AI Sales Dashboard</title>
+  <link rel="stylesheet" href="/static/css/style.css">
+</head>
+<body class="dark">
+
+<div class="app">
+  <!-- SIDEBAR -->
+  <aside class="sidebar">
+    <h2>💬 Khách hàng</h2>
+    {% for c in customers %}
+      <div class="customer" onclick="loadChat('{{c.id}}')">
+        {{c.name}} <span class="mode">{{c.mode}}</span>
+      </div>
+    {% endfor %}
+  </aside>
+
+  <!-- CHAT -->
+  <main class="chat">
+    <div id="messages"></div>
+
+    <div class="controls">
+      <button onclick="setMode('human')">🧑 Tiếp quản</button>
+      <button onclick="setMode('ai')">🤖 Trả AI</button>
+    </div>
+  </main>
+</div>
+
+<script src="/static/js/chat.js"></script>
+</body>
+</html>

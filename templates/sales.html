@@ -1,0 +1,9 @@
+{% extends "base.html" %}
+{% block content %}
+<h2>🛒 AI Sales</h2>
+
+<div id="chat"></div>
+
+<input id="input" placeholder="Khách hỏi..." />
+<button onclick="sendMessage('/api/sales/chat')">Gửi</button>
+{% endblock %}

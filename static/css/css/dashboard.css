@@ -1,0 +1,66 @@
+body {
+    margin: 0;
+    font-family: system-ui;
+    background: #f3f4f6;
+}
+
+.dashboard {
+    display: flex;
+    height: 100vh;
+}
+
+.left {
+    width: 35%;
+    background: white;
+    border-right: 1px solid #ddd;
+    padding: 10px;
+    overflow-y: auto;
+}
+
+.right {
+    flex: 1;
+    padding: 10px;
+    display: flex;
+    flex-direction: column;
+}
+
+.customer {
+    padding: 8px;
+    border-bottom: 1px solid #eee;
+    cursor: pointer;
+}
+
+.customer small {
+    display: block;
+    color: gray;
+}
+
+.chat {
+    flex: 1;
+    overflow-y: auto;
+    margin-bottom: 10px;
+}
+
+.msg {
+    padding: 8px 10px;
+    margin-bottom: 6px;
+    border-radius: 8px;
+    max-width: 80%;
+}
+
+.ai { background: #e5e7eb; }
+.user { background: #dbeafe; margin-left: auto; }
+
+.input-box {
+    display: flex;
+}
+
+input {
+    flex: 1;
+    padding: 8px;
+}
+
+button {
+    padding: 8px 12px;
+    margin-left: 6px;
+}
